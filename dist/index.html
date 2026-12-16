@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MERIDIAN — Bespoke Luxury Travel</title>
+<meta name="description" content="Handcrafted journeys to the world's most remarkable places.">
+<meta name="theme-color" content="#0f2a2e">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>html{color:#f6f1e7;background:#0f2a2e}body{margin:0}</style>
+  <script type="module" crossorigin src="/assets/index-CT2vewO1.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Blzhm3ni.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="brand" href="#top">MERIDIAN</a>
+  <nav aria-label="Primary"><a href="#destinations">Destinations</a><a href="#packages">Journeys</a><a href="#stories">Stories</a><a href="#inquire">Inquire</a></nav>
+  <a class="btn btn-sm" href="#inquire">Plan my trip</a>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Agence de voyages · Since 2009</p>
+    <h1>The world, <em>unhurried.</em></h1>
+    <p class="lede">Private journeys designed around you — villas without neighbours, guides who know the story behind the story, and time that finally feels like yours.</p>
+    <div class="cta"><a class="btn" href="#packages">View journeys</a><a class="btn ghost" href="#inquire">Speak to an advisor</a></div>
+  </div>
+  <div class="globe-wrap" id="globeWrap">
+    <canvas id="globe" width="640" height="640" aria-label="Interactive globe of destinations" role="img"></canvas>
+    <div class="globe-tip" id="tip" aria-live="polite">Drag the globe · select a destination</div>
+  </div>
+</section>
+
+<section class="section" id="destinations">
+  <div class="section-head reveal"><p class="eyebrow">Destinations</p><h2>Where to next?</h2></div>
+  <div class="dest-row reveal" id="destRow" role="group" aria-label="Filter by destination"></div>
+</section>
+
+<section class="section tint" id="packages">
+  <div class="section-head reveal"><p class="eyebrow">Signature journeys</p><h2>Curated <em>itineraries</em></h2></div>
+  <div class="filters reveal">
+    <label>Budget (per person) <output id="budOut">Any</output><input type="range" id="bud" min="2000" max="12000" step="500" value="12000"></label>
+    <label>Duration<select id="dur"><option value="0">Any</option><option value="7">Up to 7 nights</option><option value="10">Up to 10 nights</option><option value="99">10+ nights</option></select></label>
+    <p class="muted" id="count" aria-live="polite"></p>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="section" id="stories">
+  <div class="section-head reveal"><p class="eyebrow">In their words</p><h2>Stories from our travellers</h2></div>
+  <div class="quotes" id="quotes"></div>
+</section>
+
+<section class="section tint" id="inquire">
+  <div class="contact">
+    <div class="reveal"><p class="eyebrow">Begin the conversation</p><h2>Tell us your <em>dream.</em></h2>
+      <p class="lede">An advisor will reply within one working day with a first sketch of your journey. No obligation.</p>
+      <ul class="info"><li>+212 5 35 00 00 00</li><li>hello@meridian.example</li><li>Avenue Hassan II, Fès</li></ul></div>
+    <form class="form reveal" id="form">
+      <label>Full name<input name="n" required autocomplete="name"></label>
+      <div class="two"><label>Email<input name="e" type="email" required autocomplete="email"></label><label>Travellers<input name="t" type="number" min="1" max="20" value="2"></label></div>
+      <div class="two"><label>Destination<select name="d" id="fd"></select></label><label>Preferred month<input name="m" type="month"></label></div>
+      <label>Notes<textarea name="x" rows="3" placeholder="Anniversary, family, wellness, adventure…"></textarea></label>
+      <button class="btn" type="submit">Send inquiry</button>
+      <p class="ok" id="ok" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="brand">MERIDIAN</div><div class="muted small">© 2026 Demo site · Fictional agency · <a href="#top">Back to top</a></div></footer>
+<dialog id="dlg"><div class="bk" id="dlgBody"></div></dialog>
+</body>
+</html>
