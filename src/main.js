@@ -2,7 +2,9 @@ import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource-variable/inter/wght.css';
 import './style.css';
 import { destinations, packages, quotes } from './data.js';
-import { sceneSvg } from './scenes.js';
+import { photo, creditList } from './img.js';
+const PH = { maldives: 'maldives', santorini: 'santorini', kyoto: 'kyoto', marrakech: 'marrakech', patagonia: 'patagonia', bali: 'bali', serengeti: 'serengeti', amalfi: 'amalfi' };
+const sceneSvg = (d, k, par, uid) => photo(PH[d], D[d].name, par ? '(max-width:860px) 96vw, 60vw' : '(max-width:700px) 92vw, 380px');
 
 const $ = (s) => document.querySelector(s);
 const usd = (n) => '$' + n.toLocaleString('en-US');
@@ -99,3 +101,5 @@ function openJourney(p) {
   dlg.onclick = (e) => { if (e.target.id === 'dX' || e.target === dlg) dlg.close(); if (e.target.id === 'dInq') { dlg.close(); $('#fd').value = p.dest; $('#form').elements.x.value = `Interested in "${p.title}" (${p.nights} nights, from ${usd(p.price)} pp).`; $('#inquire').scrollIntoView({ behavior: 'smooth' }); } };
 }
 $('#grid').addEventListener('click', (e) => { if (e.target.closest('[data-i]')) return; const c = e.target.closest('.pkg'); if (c) openJourney(packages.find((p) => p.id === c.dataset.id)); });
+
+$('#credits').innerHTML = creditList().map((c) => `<li><a href="${c.page}" target="_blank" rel="noopener">${c.title.replace(/_/g, ' ').slice(0, 60)}</a> · ${c.author || 'Wikimedia Commons'} · ${c.license}</li>`).join('');

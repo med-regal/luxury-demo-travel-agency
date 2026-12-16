@@ -1,0 +1,137 @@
+{
+ "kyoto": {
+  "title": "Fushimi Inari Shrine @ Kyoto (13406174775).jpg",
+  "author": "Guilhem Vellut from Annecy, France",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari_Shrine_@_Kyoto_(13406174775).jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "marrakech": {
+  "title": "Arset El Bilk, Marrakesh, Morocco - panoramio (2).jpg",
+  "author": "Ben Bender",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arset_El_Bilk,_Marrakesh,_Morocco_-_panoramio_(2).jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "patagonia": {
+  "title": "1983-12 patagonien 26.jpg",
+  "author": "Hannes Grobe",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1983-12_patagonien_26.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "bali": {
+  "title": "008 The 11-Tiered Temple, Pura Ulun Danu Beratan, Bali, photograph by Anandajoti Bhikkhu.jpg",
+  "author": "Anandajoti",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:008_The_11-Tiered_Temple,_Pura_Ulun_Danu_Beratan,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "serengeti": {
+  "title": "Acacia tree on a sunrise safari at the Serengeti National Park, Tanzania.jpg",
+  "author": "Daniel Zaas",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Acacia_tree_on_a_sunrise_safari_at_the_Serengeti_National_Park,_Tanzania.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "amalfi": {
+  "title": "Cris Saur 2016 (Unsplash).jpg",
+  "author": "Cris Saur crisaur",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cris_Saur_2016_(Unsplash).jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "maldives": {
+  "title": "Anantara Kihavah - Aerial Hero Shot 2024.jpg",
+  "author": "Matheenfaiz",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anantara_Kihavah_-_Aerial_Hero_Shot_2024.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "santorini": {
+  "title": "Blue-dome-Santorini.JPG",
+  "author": "",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Blue-dome-Santorini.JPG",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   4,
+   3
+  ]
+ },
+ "hero": {
+  "title": "Positano (7923527390).jpg",
+  "author": "jimmyweee",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Positano_(7923527390).jpg",
+  "widths": [
+   800,
+   1280,
+   1600
+  ],
+  "ratio": [
+   16,
+   9
+  ]
+ }
+}
