@@ -30,6 +30,7 @@
   </div>
 </section>
 
+<ul class="trust reveal" aria-label="Why Meridian"><li><b>15 yrs</b><span>designing private journeys</span></li><li><b>4.9 / 5</b><span>from 900+ travellers</span></li><li><b>ATOL &amp; IATA</b><span>fully bonded &amp; protected</span></li><li><b>24 / 7</b><span>on-trip concierge line</span></li></ul>
 <section class="section" id="destinations">
   <div class="section-head reveal"><p class="eyebrow">Destinations</p><h2>Where to next?</h2></div>
   <div class="dest-row reveal" id="destRow" role="group" aria-label="Filter by destination"></div>
@@ -45,11 +46,21 @@
   <div class="grid" id="grid"></div>
 </section>
 
+<section class="section" id="how"><div class="section-head reveal"><p class="eyebrow">How it works</p><h2>From dream to <em>departure.</em></h2></div>
+<ol class="steps3"><li class="reveal"><b>1</b><h3>Tell us</h3><p>Share dates, budget and what makes a trip unforgettable for you.</p></li><li class="reveal"><b>2</b><h3>We design</h3><p>Within 48 hours your advisor sends a bespoke itinerary and price — refine it together.</p></li><li class="reveal"><b>3</b><h3>You travel</h3><p>Everything booked, one point of contact, 24/7 support on the ground.</p></li></ol></section>
+<section class="section tint" id="advisors"><div class="section-head reveal"><p class="eyebrow">Your advisors</p><h2>People, not algorithms.</h2></div>
+<div class="quotes"><article class="reveal adv"><div class="av">AL</div><h3>Amina L.</h3><p class="muted">Indian Ocean &amp; Africa · 12 yrs</p></article><article class="reveal adv"><div class="av">TK</div><h3>Thomas K.</h3><p class="muted">Asia &amp; Pacific · 9 yrs</p></article><article class="reveal adv"><div class="av">SR</div><h3>Sara R.</h3><p class="muted">Europe &amp; Mediterranean · 14 yrs</p></article></div></section>
 <section class="section" id="stories">
   <div class="section-head reveal"><p class="eyebrow">In their words</p><h2>Stories from our travellers</h2></div>
   <div class="quotes" id="quotes"></div>
 </section>
 
+<section class="section" id="faq"><div class="section-head reveal"><p class="eyebrow">Good to know</p><h2>Frequently asked</h2></div><div class="faq reveal">
+<details><summary>Is there a fee to plan my trip?</summary><p>No. Your first itinerary is complimentary; we are paid by our partners, so your price is never inflated.</p></details>
+<details><summary>How far in advance should I book?</summary><p>6–9 months for peak seasons and safaris; 6–8 weeks for most city and beach escapes.</p></details>
+<details><summary>Can I customise a listed journey?</summary><p>Every journey is a starting point — hotels, pace, activities and dates are all adjustable.</p></details>
+<details><summary>What if plans change?</summary><p>Flexible terms on most journeys and full travel-insurance guidance. Your advisor handles rebooking.</p></details>
+<details><summary>How do payments work?</summary><p>A 20% deposit secures your journey; the balance is due 60 days before departure.</p></details></div></section>
 <section class="section tint" id="inquire">
   <div class="contact">
     <div class="reveal"><p class="eyebrow">Begin the conversation</p><h2>Tell us your <em>dream.</em></h2>
@@ -59,6 +70,8 @@
       <label>Full name<input name="n" required autocomplete="name"></label>
       <div class="two"><label>Email<input name="e" type="email" required autocomplete="email"></label><label>Travellers<input name="t" type="number" min="1" max="20" value="2"></label></div>
       <div class="two"><label>Destination<select name="d" id="fd"></select></label><label>Preferred month<input name="m" type="month"></label></div>
+      <div class="two"><label>Budget per person<select name="b"><option>$3–5k</option><option>$5–8k</option><option>$8–12k</option><option>$12k+</option></select></label><label>Trip length<select name="l"><option>5–7 nights</option><option>8–10 nights</option><option>11+ nights</option></select></label></div>
+      <fieldset class="int"><legend>I'm drawn to</legend><label class="check"><input type="checkbox" name="i" value="Beach"> Beach</label><label class="check"><input type="checkbox" name="i" value="Culture"> Culture</label><label class="check"><input type="checkbox" name="i" value="Wellness"> Wellness</label><label class="check"><input type="checkbox" name="i" value="Adventure"> Adventure</label><label class="check"><input type="checkbox" name="i" value="Gastronomy"> Gastronomy</label></fieldset>
       <label>Notes<textarea name="x" rows="3" placeholder="Anniversary, family, wellness, adventure…"></textarea></label>
       <button class="btn" type="submit">Send inquiry</button>
       <p class="ok" id="ok" role="status" hidden></p>
@@ -66,7 +79,9 @@
   </div>
 </section>
 </main>
+<form class="news" id="news"><label for="nl">Travel notes, twice a month</label><div><input id="nl" type="email" placeholder="Your email" required autocomplete="email"><button class="btn btn-sm" type="submit">Subscribe</button></div><p class="ok" id="nlOk" hidden>Merci — welcome aboard.</p></form>
 <footer class="footer"><div class="brand">MERIDIAN</div><div class="muted small">© 2026 Demo site · Fictional agency · <a href="#top">Back to top</a></div></footer>
 <dialog id="dlg"><div class="bk" id="dlgBody"></div></dialog>
+<a class="wa" href="https://wa.me/212500000000?text=Hello%20Meridian%2C%20I%27d%20like%20to%20plan%20a%20trip" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
 </body>
 </html>

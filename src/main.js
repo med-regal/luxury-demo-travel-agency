@@ -76,6 +76,8 @@ $('#grid').addEventListener('click', (e) => {
 $('#quotes').innerHTML = quotes.map(([q, n, w]) => `<figure class="quote reveal"><blockquote>“${q}”</blockquote><figcaption>${n}<span> · ${w}</span></figcaption></figure>`).join('');
 $('#form').addEventListener('submit', (e) => {
   e.preventDefault(); const f = e.target.elements;
-  const ok = $('#ok'); ok.hidden = false; ok.textContent = `Merci, ${f.n.value.split(' ')[0]}. An advisor will write to ${f.e.value} within one working day.`; e.target.reset();
+  const ok = $('#ok'); ok.hidden = false; ok.textContent = `Merci, ${f.n.value.split(' ')[0]}. An advisor will write to ${f.e.value} within one working day with a first itinerary sketch.`; e.target.reset();
 });
 render(); observe();
+$('#news').addEventListener('submit', (e) => { e.preventDefault(); $('#nlOk').hidden = false; e.target.reset(); });
+observe();
