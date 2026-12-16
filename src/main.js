@@ -2,19 +2,14 @@ import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource-variable/inter/wght.css';
 import './style.css';
 import { destinations, packages, quotes } from './data.js';
+import { sceneSvg } from './scenes.js';
 
 const $ = (s) => document.querySelector(s);
 const usd = (n) => '$' + n.toLocaleString('en-US');
 const D = Object.fromEntries(destinations.map((d) => [d.id, d]));
 let dest = 'all';
 
-// Generated SVG scenery (no image requests, no CLS)
-const scene = (d, seed = 0) => {
-  const [a, b] = D[d].hue, id = d + seed;
-  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="s${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
-  <rect width="400" height="300" fill="url(#s${id})"/><circle cx="${280 - seed * 20}" cy="90" r="34" fill="#fff" opacity=".35"/>
-  <path d="M0 210c60-50 110-30 170-10s120 10 230-40v140H0z" fill="${b}" opacity=".55"/><path d="M0 240c80-30 150-10 220 5s120-5 180-25v80H0z" fill="${b}" opacity=".85"/></svg>`;
-};
+const scene = (d, seed = 0) => sceneSvg(d, seed);
 
 // ---------- Globe: lazy, only when visible ----------
 const wrap = $('#globeWrap'), canvas = $('#globe'), tip = $('#tip');
@@ -39,7 +34,7 @@ function setDest(id, scroll) {
   globe?.select(id === 'all' ? null : id);
   tip.textContent = id === 'all' ? 'Drag the globe · select a destination' : `${D[id].name} — ${packages.filter((p) => p.dest === id).length} journey(s)`;
   if (id !== 'all') $('#fd').value = id;
-  render(); if (scroll) $('#packages').scrollIntoView({ behavior: 'smooth' });
+  feature(); render(); if (scroll) $('#packages').scrollIntoView({ behavior: 'smooth' });
 }
 
 // ---------- Packages ----------
@@ -81,3 +76,26 @@ $('#form').addEventListener('submit', (e) => {
 render(); observe();
 $('#news').addEventListener('submit', (e) => { e.preventDefault(); $('#nlOk').hidden = false; e.target.reset(); });
 observe();
+
+// ---------- Featured destination (parallax) ----------
+const INFO = { maldives: ['Nov – Apr', '9 h from Casablanca'], santorini: ['May – Oct', '5 h from Casablanca'], kyoto: ['Mar – May · Oct – Nov', '17 h from Casablanca'], marrakech: ['Mar – May · Sep – Nov', '1 h from Casablanca'], patagonia: ['Nov – Mar', '22 h from Casablanca'], bali: ['Apr – Oct', '19 h from Casablanca'], serengeti: ['Jun – Oct', '13 h from Casablanca'], amalfi: ['May – Sep', '4 h from Casablanca'] };
+function feature() {
+  const id = dest === 'all' ? 'maldives' : dest, d = D[id], list = packages.filter((p) => p.dest === id), low = Math.min(...list.map((p) => p.price));
+  $('#feature').innerHTML = `<div class="fscene" id="fscene">${sceneSvg(id, 0, true, 'f')}<div class="fshade"></div></div>
+    <div class="fcopy"><p class="eyebrow">Featured destination</p><h3>${d.name}</h3><dl><div><dt>Best time</dt><dd>${INFO[id][0]}</dd></div><div><dt>Flight</dt><dd>${INFO[id][1]}</dd></div><div><dt>Journeys</dt><dd>${list.length} from ${usd(low)}</dd></div></dl><a class="btn btn-sm" href="#packages" data-view-dest="${id}">View journeys</a></div>`;
+}
+$('#feature').addEventListener('pointermove', (e) => { const r = e.currentTarget.getBoundingClientRect(); const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; requestAnimationFrame(() => { e.currentTarget.style.setProperty('--mx', x.toFixed(3)); e.currentTarget.style.setProperty('--my', y.toFixed(3)); }); });
+$('#feature').addEventListener('click', (e) => { if (e.target.dataset.viewDest) setDest(e.target.dataset.viewDest); });
+feature();
+
+// ---------- Journey detail ----------
+const dlg = $('#dlg');
+function openJourney(p) {
+  const days = ['Arrival and private transfer', ...p.tags, 'A free day at leisure — your advisor can suggest options', 'Departure with private transfer'];
+  $('#dlgBody').innerHTML = `<button class="x" type="button" id="dX" aria-label="Close">×</button><div class="dhero">${sceneSvg(p.dest, 1, false, 'd')}<div class="fshade"></div><div class="dt"><p class="eyebrow">${D[p.dest].name} · ${p.nights} nights</p><h3>${p.title}</h3></div></div>
+  <div class="dcols"><div><h4>Itinerary</h4><ol class="days">${days.map((t, i) => `<li><b>Day ${i + 1}</b><span>${t}</span></li>`).join('')}</ol></div>
+  <div><h4>Included</h4><ul class="incl"><li>Handpicked luxury stays</li><li>All private transfers</li><li>Expert local guides</li><li>Daily breakfast &amp; select dinners</li><li>24/7 concierge line</li></ul><div class="dprice"><span>from</span> <b>${usd(p.price)}</b> <small>per person</small></div><button class="btn full" type="button" id="dInq">Request this journey</button></div></div>`;
+  dlg.showModal();
+  dlg.onclick = (e) => { if (e.target.id === 'dX' || e.target === dlg) dlg.close(); if (e.target.id === 'dInq') { dlg.close(); $('#fd').value = p.dest; $('#form').elements.x.value = `Interested in "${p.title}" (${p.nights} nights, from ${usd(p.price)} pp).`; $('#inquire').scrollIntoView({ behavior: 'smooth' }); } };
+}
+$('#grid').addEventListener('click', (e) => { if (e.target.closest('[data-i]')) return; const c = e.target.closest('.pkg'); if (c) openJourney(packages.find((p) => p.id === c.dataset.id)); });
