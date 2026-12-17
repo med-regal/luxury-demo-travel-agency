@@ -1,92 +1,81 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MERIDIAN — Bespoke Luxury Travel</title>
-<meta name="description" content="Handcrafted journeys to the world's most remarkable places.">
+<title>MERIDIAN — Agence de voyages au Maroc</title>
+<meta name="description" content="Omra, Dubaï, Istanbul, Espagne, Malaisie et désert du Maroc. Devis gratuit, accompagnement visa, paiement échelonné.">
 <meta name="theme-color" content="#0f2a2e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<style>html{color:#f6f1e7;background:#0f2a2e}body{margin:0}</style>
-  <script type="module" crossorigin src="/assets/index-BqpCIqXh.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-vD2Edzlc.css">
+<link rel="preload" as="image" href="/img/hero-1280.webp" imagesrcset="/img/hero-800.webp 800w, /img/hero-1280.webp 1280w, /img/hero-1600.webp 1600w" imagesizes="100vw">
+<style>html{color:#f6f1e7;background:#0f2a2e}body{margin:0}</style>
+  <script type="module" crossorigin src="/assets/index-DIp8tYUo.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-DP0kpMZT.css">
 </head>
 <body>
-<header class="nav" id="nav">
+<header class="nav">
   <a class="brand" href="#top">MERIDIAN</a>
-  <nav aria-label="Primary"><a href="#destinations">Destinations</a><a href="#packages">Journeys</a><a href="#stories">Stories</a><a href="#inquire">Inquire</a></nav>
-  <a class="btn btn-sm" href="#inquire">Plan my trip</a>
+  <nav aria-label="Navigation"><a href="#packages">Voyages</a><a href="#services">Services</a><a href="#faq">FAQ</a><a href="#inquire">Contact</a></nav>
+  <a class="btn btn-sm" href="#inquire">Devis gratuit</a>
 </header>
 <main id="top">
 <section class="hero">
-  <img class="herobg" src="/img/hero-1280.webp" srcset="/img/hero-800.webp 800w, /img/hero-1280.webp 1280w, /img/hero-1600.webp 1600w" sizes="100vw" width="1280" height="720" alt="Amalfi Coast road above the sea" fetchpriority="high" decoding="async">
+  <img class="herobg" src="/img/hero-1280.webp" srcset="/img/hero-800.webp 800w, /img/hero-1280.webp 1280w, /img/hero-1600.webp 1600w" sizes="100vw" width="1280" height="720" alt="" fetchpriority="high" decoding="async">
   <div class="herotint"></div>
   <div class="hero-copy">
-    <p class="eyebrow">Agence de voyages · Since 2009</p>
-    <h1>The world, <em>unhurried.</em></h1>
-    <p class="lede">Private journeys designed around you — villas without neighbours, guides who know the story behind the story, and time that finally feels like yours.</p>
-    <div class="cta"><a class="btn" href="#packages">View journeys</a><a class="btn ghost" href="#inquire">Speak to an advisor</a></div>
-  </div>
-  <div class="globe-wrap" id="globeWrap">
-    <canvas id="globe" width="640" height="640" aria-label="Interactive globe of destinations" role="img"></canvas>
-    <div class="globe-tip" id="tip" aria-live="polite">Drag the globe · select a destination</div>
+    <p class="eyebrow">Agence de voyages · Maroc</p>
+    <h1>Voyagez l’esprit <em>tranquille.</em></h1>
+    <p class="lede">Omra, Dubaï, Istanbul, Espagne, Malaisie ou désert du Maroc — vols, hôtels, visa et accompagnement par une seule équipe.</p>
+    <form class="finder" id="finder">
+      <label>Destination<select id="fdest"><option value="all">Toutes</option></select></label>
+      <label>Budget max / personne<select id="fbud"><option value="0">Tous budgets</option><option value="2000">Jusqu’à 2 000 MAD</option><option value="15000">Jusqu’à 15 000 MAD</option><option value="20000">Jusqu’à 20 000 MAD</option></select></label>
+      <button class="btn" type="submit">Rechercher</button>
+    </form>
   </div>
 </section>
 
-<ul class="trust reveal" aria-label="Why Meridian"><li><b>15 yrs</b><span>designing private journeys</span></li><li><b>4.9 / 5</b><span>from 900+ travellers</span></li><li><b>ATOL &amp; IATA</b><span>fully bonded &amp; protected</span></li><li><b>24 / 7</b><span>on-trip concierge line</span></li></ul>
-<section class="section" id="destinations">
-  <div class="section-head reveal"><p class="eyebrow">Destinations</p><h2>Where to next?</h2></div>
-  <div class="dest-row reveal" id="destRow" role="group" aria-label="Filter by destination"></div>
-  <div class="feature reveal" id="feature"></div>
-</section>
+<ul class="trust" aria-label="Nos engagements"><li><b>Devis gratuit</b><span>réponse sous 24 h</span></li><li><b>Visa</b><span>accompagnement des démarches</span></li><li><b>Paiement échelonné</b><span>acompte puis solde</span></li><li><b>Assistance</b><span>joignable pendant le voyage</span></li></ul>
 
-<section class="section tint" id="packages">
-  <div class="section-head reveal"><p class="eyebrow">Signature journeys</p><h2>Curated <em>itineraries</em></h2></div>
-  <div class="filters reveal">
-    <label>Budget (per person) <output id="budOut">Any</output><input type="range" id="bud" min="2000" max="12000" step="500" value="12000"></label>
-    <label>Duration<select id="dur"><option value="0">Any</option><option value="7">Up to 7 nights</option><option value="10">Up to 10 nights</option><option value="99">10+ nights</option></select></label>
-    <p class="muted" id="count" aria-live="polite"></p>
-  </div>
+<section class="section" id="packages">
+  <div class="section-head reveal"><p class="eyebrow">Nos voyages</p><h2>Départs depuis le Maroc</h2><p class="muted small">Prix « dès », par personne, en dirhams — indicatifs, selon dates et disponibilités.</p></div>
+  <div class="filters reveal" id="chips" role="group" aria-label="Filtrer par destination"></div>
+  <p class="muted" id="count" aria-live="polite"></p>
   <div class="grid" id="grid"></div>
 </section>
 
-<section class="section" id="how"><div class="section-head reveal"><p class="eyebrow">How it works</p><h2>From dream to <em>departure.</em></h2></div>
-<ol class="steps3"><li class="reveal"><b>1</b><h3>Tell us</h3><p>Share dates, budget and what makes a trip unforgettable for you.</p></li><li class="reveal"><b>2</b><h3>We design</h3><p>Within 48 hours your advisor sends a bespoke itinerary and price — refine it together.</p></li><li class="reveal"><b>3</b><h3>You travel</h3><p>Everything booked, one point of contact, 24/7 support on the ground.</p></li></ol></section>
-<section class="section tint" id="advisors"><div class="section-head reveal"><p class="eyebrow">Your advisors</p><h2>People, not algorithms.</h2></div>
-<div class="quotes"><article class="reveal adv"><div class="av">AL</div><h3>Amina L.</h3><p class="muted">Indian Ocean &amp; Africa · 12 yrs</p></article><article class="reveal adv"><div class="av">TK</div><h3>Thomas K.</h3><p class="muted">Asia &amp; Pacific · 9 yrs</p></article><article class="reveal adv"><div class="av">SR</div><h3>Sara R.</h3><p class="muted">Europe &amp; Mediterranean · 14 yrs</p></article></div></section>
-<section class="section" id="stories">
-  <div class="section-head reveal"><p class="eyebrow">In their words</p><h2>Stories from our travellers</h2></div>
-  <div class="quotes" id="quotes"></div>
+<section class="section tint" id="services">
+  <div class="section-head reveal"><p class="eyebrow">Services</p><h2>Tout est pris en charge</h2></div>
+  <div class="svc">
+    <article class="reveal"><h3>Billets d’avion</h3><p>Vols au départ de Casablanca, Marrakech, Fès, Tanger et Agadir.</p></article>
+    <article class="reveal"><h3>Hôtels</h3><p>Sélection d’hôtels adaptés à votre budget, du 3★ au 5★.</p></article>
+    <article class="reveal"><h3>Visa &amp; documents</h3><p>Constitution et suivi des dossiers de visa.</p></article>
+    <article class="reveal"><h3>Omra &amp; pèlerinage</h3><p>Formules confort et VIP avec encadrement.</p></article>
+    <article class="reveal"><h3>Circuits au Maroc</h3><p>Désert, villes impériales, côte atlantique.</p></article>
+    <article class="reveal"><h3>Assurance voyage</h3><p>Conseils et souscription avant le départ.</p></article>
+  </div>
 </section>
 
-<section class="section" id="faq"><div class="section-head reveal"><p class="eyebrow">Good to know</p><h2>Frequently asked</h2></div><div class="faq reveal">
-<details><summary>Is there a fee to plan my trip?</summary><p>No. Your first itinerary is complimentary; we are paid by our partners, so your price is never inflated.</p></details>
-<details><summary>How far in advance should I book?</summary><p>6–9 months for peak seasons and safaris; 6–8 weeks for most city and beach escapes.</p></details>
-<details><summary>Can I customise a listed journey?</summary><p>Every journey is a starting point — hotels, pace, activities and dates are all adjustable.</p></details>
-<details><summary>What if plans change?</summary><p>Flexible terms on most journeys and full travel-insurance guidance. Your advisor handles rebooking.</p></details>
-<details><summary>How do payments work?</summary><p>A 20% deposit secures your journey; the balance is due 60 days before departure.</p></details></div></section>
+<section class="section" id="faq"><div class="section-head reveal"><p class="eyebrow">Questions fréquentes</p><h2>Bon à savoir</h2></div><div class="faq reveal" id="faqList"></div></section>
+
 <section class="section tint" id="inquire">
   <div class="contact">
-    <div class="reveal"><p class="eyebrow">Begin the conversation</p><h2>Tell us your <em>dream.</em></h2>
-      <p class="lede">An advisor will reply within one working day with a first sketch of your journey. No obligation.</p>
-      <ul class="info"><li>+212 5 35 00 00 00</li><li>hello@meridian.example</li><li>Avenue Hassan II, Fès</li></ul></div>
+    <div class="reveal"><p class="eyebrow">Contact</p><h2>Demandez votre <em>devis.</em></h2>
+      <p class="lede">Dites-nous où vous souhaitez partir. Nous revenons vers vous avec une proposition détaillée.</p>
+      <ul class="info"><li>+212 5 35 00 00 00</li><li>contact@meridian.example</li><li>Avenue Hassan II, Fès</li></ul></div>
     <form class="form reveal" id="form">
-      <label>Full name<input name="n" required autocomplete="name"></label>
-      <div class="two"><label>Email<input name="e" type="email" required autocomplete="email"></label><label>Travellers<input name="t" type="number" min="1" max="20" value="2"></label></div>
-      <div class="two"><label>Destination<select name="d" id="fd"></select></label><label>Preferred month<input name="m" type="month"></label></div>
-      <div class="two"><label>Budget per person<select name="b"><option>$3–5k</option><option>$5–8k</option><option>$8–12k</option><option>$12k+</option></select></label><label>Trip length<select name="l"><option>5–7 nights</option><option>8–10 nights</option><option>11+ nights</option></select></label></div>
-      <fieldset class="int"><legend>I'm drawn to</legend><label class="check"><input type="checkbox" name="i" value="Beach"> Beach</label><label class="check"><input type="checkbox" name="i" value="Culture"> Culture</label><label class="check"><input type="checkbox" name="i" value="Wellness"> Wellness</label><label class="check"><input type="checkbox" name="i" value="Adventure"> Adventure</label><label class="check"><input type="checkbox" name="i" value="Gastronomy"> Gastronomy</label></fieldset>
-      <label>Notes<textarea name="x" rows="3" placeholder="Anniversary, family, wellness, adventure…"></textarea></label>
-      <button class="btn" type="submit">Send inquiry</button>
+      <label>Nom complet<input name="n" required autocomplete="name"></label>
+      <div class="two"><label>Téléphone<input name="t" type="tel" required autocomplete="tel"></label><label>Voyageurs<input name="v" type="number" min="1" max="30" value="2"></label></div>
+      <div class="two"><label>Destination<select name="d" id="fd"></select></label><label>Mois de départ<input name="m" type="month"></label></div>
+      <label>Message<textarea name="x" rows="3"></textarea></label>
+      <button class="btn" type="submit">Envoyer ma demande</button>
       <p class="ok" id="ok" role="status" hidden></p>
     </form>
   </div>
 </section>
 </main>
-<form class="news" id="news"><label for="nl">Travel notes, twice a month</label><div><input id="nl" type="email" placeholder="Your email" required autocomplete="email"><button class="btn btn-sm" type="submit">Subscribe</button></div><p class="ok" id="nlOk" hidden>Merci — welcome aboard.</p></form>
-<details class="credits"><summary>Photo credits</summary><ul id="credits"></ul></details>
-<footer class="footer"><div class="brand">MERIDIAN</div><div class="muted small">© 2026 Demo site · Fictional agency · <a href="#top">Back to top</a></div></footer>
+<details class="credits"><summary>Crédits photos</summary><ul id="credits"></ul></details>
+<footer class="footer"><div class="brand">MERIDIAN</div><div class="muted small">© 2026 Site de démonstration · <a href="#top">Haut de page</a></div></footer>
+<a class="wa" href="https://wa.me/212500000000?text=Bonjour%2C%20je%20souhaite%20un%20devis" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
 <dialog id="dlg"><div class="bk" id="dlgBody"></div></dialog>
-<a class="wa" href="https://wa.me/212500000000?text=Hello%20Meridian%2C%20I%27d%20like%20to%20plan%20a%20trip" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
 </body>
 </html>

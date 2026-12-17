@@ -1,129 +1,159 @@
 {
- "kyoto": {
-  "title": "Fushimi Inari Shrine @ Kyoto (13406174775).jpg",
-  "author": "Guilhem Vellut from Annecy, France",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Fushimi_Inari_Shrine_@_Kyoto_(13406174775).jpg",
-  "widths": [
-   480,
-   800,
-   1200
-  ],
-  "ratio": [
-   4,
-   3
-  ]
- },
- "marrakech": {
-  "title": "Arset El Bilk, Marrakesh, Morocco - panoramio (2).jpg",
-  "author": "Ben Bender",
-  "license": "CC BY-SA 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Arset_El_Bilk,_Marrakesh,_Morocco_-_panoramio_(2).jpg",
-  "widths": [
-   480,
-   800,
-   1200
-  ],
-  "ratio": [
-   4,
-   3
-  ]
- },
- "patagonia": {
-  "title": "1983-12 patagonien 26.jpg",
-  "author": "Hannes Grobe",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:1983-12_patagonien_26.jpg",
-  "widths": [
-   480,
-   800,
-   1200
-  ],
-  "ratio": [
-   4,
-   3
-  ]
- },
- "bali": {
-  "title": "008 The 11-Tiered Temple, Pura Ulun Danu Beratan, Bali, photograph by Anandajoti Bhikkhu.jpg",
-  "author": "Anandajoti",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:008_The_11-Tiered_Temple,_Pura_Ulun_Danu_Beratan,_Bali,_photograph_by_Anandajoti_Bhikkhu.jpg",
-  "widths": [
-   480,
-   800,
-   1200
-  ],
-  "ratio": [
-   4,
-   3
-  ]
- },
- "serengeti": {
-  "title": "Acacia tree on a sunrise safari at the Serengeti National Park, Tanzania.jpg",
-  "author": "Daniel Zaas",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Acacia_tree_on_a_sunrise_safari_at_the_Serengeti_National_Park,_Tanzania.jpg",
-  "widths": [
-   480,
-   800,
-   1200
-  ],
-  "ratio": [
-   4,
-   3
-  ]
- },
- "amalfi": {
-  "title": "Cris Saur 2016 (Unsplash).jpg",
-  "author": "Cris Saur crisaur",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File:Cris_Saur_2016_(Unsplash).jpg",
-  "widths": [
-   480,
-   800,
-   1200
-  ],
-  "ratio": [
-   4,
-   3
-  ]
- },
- "maldives": {
-  "title": "Anantara Kihavah - Aerial Hero Shot 2024.jpg",
-  "author": "Matheenfaiz",
-  "license": "CC BY-SA 4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Anantara_Kihavah_-_Aerial_Hero_Shot_2024.jpg",
-  "widths": [
-   480,
-   800,
-   1200
-  ],
-  "ratio": [
-   4,
-   3
-  ]
- },
- "santorini": {
-  "title": "Blue-dome-Santorini.JPG",
-  "author": "",
+ "mecca": {
+  "title": "Haram 28-02-2012 - panoramio.jpg",
+  "author": "ahmetyetkin1",
   "license": "CC BY 3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Blue-dome-Santorini.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Haram_28-02-2012_-_panoramio.jpg",
   "widths": [
    480,
    800,
    1200
   ],
   "ratio": [
-   4,
-   3
+   3,
+   2
+  ]
+ },
+ "medina": {
+  "title": "Masjid Nabawi. Medina, Saudi Arabia.jpg",
+  "author": "",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Masjid_Nabawi._Medina,_Saudi_Arabia.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "dubai": {
+  "title": "The Dubai Fountain & Burj Khalifa Pixabay.jpg",
+  "author": "Christian Raggini",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Dubai_Fountain_%26_Burj_Khalifa_Pixabay.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "dubai2": {
+  "title": "Long exposure photo of Burj Khalifa in Dubai at night by Robert Bock, 2016 (Unsplash).jpg",
+  "author": "Robert Bock robertbock",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Long_exposure_photo_of_Burj_Khalifa_in_Dubai_at_night_by_Robert_Bock,_2016_(Unsplash).jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "istanbul": {
+  "title": "20131206 Istanbul 086.jpg",
+  "author": "Mark Ahsmann",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20131206_Istanbul_086.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "barcelona": {
+  "title": "Glory facade side of the Sagrada Familia - January 2024.jpg",
+  "author": "Tetiana Stepanets",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Glory_facade_side_of_the_Sagrada_Familia_-_January_2024.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "kl": {
+  "title": "FourSeasonsKL January2018.jpg",
+  "author": "Benjy8769",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FourSeasonsKL_January2018.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "merzouga": {
+  "title": "Camel Tour on Erg Chebbi riding across the dunes.jpg",
+  "author": "Johannes K Becker",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camel_Tour_on_Erg_Chebbi_riding_across_the_dunes.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "merzouga2": {
+  "title": "Boy Leading Camels (4803945535).jpg",
+  "author": "Mike Prince from Bangalore, India",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Boy_Leading_Camels_(4803945535).jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
+  ]
+ },
+ "sharm": {
+  "title": "20131206 Istanbul 086.jpg",
+  "author": "Mark Ahsmann",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20131206_Istanbul_086.jpg",
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "ratio": [
+   3,
+   2
   ]
  },
  "hero": {
-  "title": "Positano (7923527390).jpg",
-  "author": "jimmyweee",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Positano_(7923527390).jpg",
+  "title": "Camel in Erg Chebbi.jpg",
+  "author": "ThartmannWiki",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Camel_in_Erg_Chebbi.jpg",
   "widths": [
    800,
    1280,

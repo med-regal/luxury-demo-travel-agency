@@ -1,26 +1,27 @@
-// lat/lon in degrees for globe pins
+// Moroccan-market packages. Prices: per person, MAD, "from" — indicative, based on published rates of Moroccan agencies (Dec 2026).
 export const destinations = [
-  { id: 'maldives', name: 'Maldives', lat: 3.2, lon: 73.2, hue: ['#1c8a8f', '#0b3a45'] },
-  { id: 'santorini', name: 'Greece', lat: 36.4, lon: 25.4, hue: ['#e9eef2', '#4f7fae'] },
-  { id: 'kyoto', name: 'Japan', lat: 35.0, lon: 135.7, hue: ['#e8a4b0', '#5b2a3a'] },
-  { id: 'marrakech', name: 'Morocco', lat: 31.6, lon: -8.0, hue: ['#d98a52', '#6b2e1d'] },
-  { id: 'patagonia', name: 'Patagonia', lat: -50.9, lon: -73.0, hue: ['#9bb6c6', '#2a3b4a'] },
-  { id: 'bali', name: 'Bali', lat: -8.4, lon: 115.2, hue: ['#6aa66a', '#1e4a35'] },
-  { id: 'serengeti', name: 'Tanzania', lat: -2.3, lon: 34.8, hue: ['#e1b25c', '#6b4513'] },
-  { id: 'amalfi', name: 'Italy', lat: 40.6, lon: 14.6, hue: ['#f0c36d', '#2f6f8f'] },
+  { id: 'omra', name: 'Omra', photo: 'mecca' },
+  { id: 'dubai', name: 'Dubaï', photo: 'dubai' },
+  { id: 'turquie', name: 'Turquie & Égypte', photo: 'istanbul' },
+  { id: 'espagne', name: 'Espagne', photo: 'barcelona' },
+  { id: 'malaisie', name: 'Malaisie', photo: 'kl' },
+  { id: 'maroc', name: 'Désert du Maroc', photo: 'merzouga' },
 ];
 export const packages = [
-  { id: 'p1', dest: 'maldives', title: 'Overwater Sanctuary', nights: 7, price: 6400, tags: ['Private pool villa', 'Seaplane transfer', 'Sunset dhoni cruise'] },
-  { id: 'p2', dest: 'santorini', title: 'Aegean Whitewash', nights: 6, price: 4200, tags: ['Caldera suite', 'Private yacht day', 'Winemaker dinner'] },
-  { id: 'p3', dest: 'kyoto', title: 'Hidden Kyoto', nights: 9, price: 7800, tags: ['Ryokan stays', 'Tea master session', 'After-hours temple access'] },
-  { id: 'p4', dest: 'marrakech', title: 'Riad & Atlas', nights: 5, price: 2900, tags: ['Private riad', 'Atlas kasbah lunch', 'Desert dinner under stars'] },
-  { id: 'p5', dest: 'patagonia', title: 'End of the World', nights: 11, price: 11200, tags: ['Eco-domes', 'Glacier helicopter', 'Private naturalist'] },
-  { id: 'p6', dest: 'bali', title: 'Ubud Retreat', nights: 8, price: 3800, tags: ['Jungle villa', 'Daily wellness ritual', 'Temple blessing'] },
-  { id: 'p7', dest: 'serengeti', title: 'Great Migration', nights: 10, price: 9600, tags: ['Mobile camp', 'Balloon safari', 'Private guide & vehicle'] },
-  { id: 'p8', dest: 'amalfi', title: 'La Dolce Costiera', nights: 6, price: 5300, tags: ['Cliffside villa', 'Capri by boat', 'Lemon-grove cookery'] },
+  { id: 'p1', dest: 'omra', title: 'Omra Confort', photo: 'mecca', duration: 'Selon dates de départ', price: 12500, tags: ['Vols depuis le Maroc', 'Hôtels Makkah & Madinah', 'Visa et encadrement inclus'], note: 'Départs réguliers toute l’année.' },
+  { id: 'p2', dest: 'omra', title: 'Omra VIP 5★', photo: 'medina', duration: 'Selon dates de départ', price: 19900, tags: ['Hébergement 5★', 'Hôtels face au Haram', 'Accompagnateur dédié'], note: 'Formule premium.' },
+  { id: 'p3', dest: 'dubai', title: 'Dubaï — 7 jours', photo: 'dubai', duration: '7 jours / 5 nuits', price: 12900, tags: ['Vols + hôtel', 'Transferts aéroport', 'Visite de la ville'], note: 'Idéal en famille ou en couple.' },
+  { id: 'p4', dest: 'dubai', title: 'Istanbul & Dubaï', photo: 'dubai2', duration: 'Combiné 2 villes', price: 12500, tags: ['Istanbul et Dubaï', 'Vols + hôtels', 'Excursions optionnelles'], note: 'Tarif d’appel, selon dates.' },
+  { id: 'p5', dest: 'turquie', title: 'Istanbul & Charm El-Cheikh', photo: 'istanbul', duration: '11 jours', price: 13950, tags: ['Istanbul puis mer Rouge', 'Vols + hôtels', 'Formule demi-pension'], note: 'Combiné culture et détente.' },
+  { id: 'p6', dest: 'espagne', title: 'Barcelone – Valence – Madrid', photo: 'barcelona', duration: 'Circuit 3 villes', price: 13500, tags: ['3 grandes villes', 'Vols + hôtels', 'Visa Schengen : accompagnement'], note: 'Visa à prévoir.' },
+  { id: 'p7', dest: 'malaisie', title: 'Malaisie', photo: 'kl', duration: '12 jours', price: 28500, tags: ['Kuala Lumpur et plus', 'Vols + hôtels', 'Circuit guidé'], note: 'Long-courrier.' },
+  { id: 'p8', dest: 'maroc', title: 'Merzouga — essentiel', photo: 'merzouga', duration: '3 jours depuis Marrakech', price: 800, tags: ['4×4 climatisé', 'Nuit en bivouac', 'Repas principaux inclus'], note: 'Tarif d’appel, selon date et options.' },
+  { id: 'p9', dest: 'maroc', title: 'Merzouga — camp de luxe', photo: 'merzouga2', duration: '3 jours depuis Marrakech', price: 1303, tags: ['Camp de luxe', 'Option dromadaire & quad', 'Dîner sous les étoiles'], note: 'Circuit privé dès 5 865 MAD / pers.' },
 ];
-export const quotes = [
-  ['We have never felt so looked after. Every detail anticipated, none of it visible.', 'Yasmine & Omar', 'Maldives, 2025'],
-  ['A Japan that no guidebook could give us. Pure magic from the first morning.', 'The Delacroix family', 'Kyoto, 2025'],
-  ['Our advisor rebuilt the safari twice for our children. Extraordinary patience.', 'Dr. A. Benali', 'Tanzania, 2026'],
+export const faq = [
+  ['Quels documents faut-il pour voyager ?', 'Un passeport valide (généralement 6 mois après le retour) et, selon la destination, un visa. Notre équipe vous accompagne dans les démarches (Schengen, Émirats, Malaisie…).'],
+  ['Comment réserver l’Omra ?', 'Choisissez une formule, envoyez votre demande : nous vous confirmons les dates, les hôtels et les documents nécessaires, puis nous gérons le visa et l’encadrement.'],
+  ['Les prix sont-ils définitifs ?', 'Les prix « dès » sont des tarifs d’appel par personne qui varient selon la date, la saison et la chambre. Vous recevez un devis écrit précis avant tout paiement.'],
+  ['Puis-je payer en plusieurs fois ?', 'Oui, un acompte confirme la réservation et le solde est réglé avant le départ (modalités sur devis).'],
+  ['Que comprennent les circuits dans le désert ?', 'Transport en 4×4 climatisé, hébergement en bivouac ou camp, et repas principaux. Chameau, quad et privatisation sont en option.'],
 ];
